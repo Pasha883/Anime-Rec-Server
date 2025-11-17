@@ -8,7 +8,7 @@ import pandas as pd
 import asyncio
 import concurrent.futures
 
-from typing import Sequence
+from typing import Sequence, List
 
 import Inference as bert
 import knn_pipeline as knn
@@ -70,6 +70,9 @@ app.add_middleware(
 class recsRequest(BaseModel):
     animeLibId: int
     top_k: int = 20
+
+class recsResponse(BaseModel):
+    recs: List[str]
 
 def getRecsFromBert (animeId: int, num_recs: int):
     mask = animeLib.animelib_id == animeId
