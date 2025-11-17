@@ -1,0 +1,43 @@
+nohup: ignoring input
+INFO:     Will watch for changes in these directories: ['/home/apdontsov/animeRecSystem']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [100633] using StatReload
+INFO:     Started server process [100636]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+System Init...
+Loaded anime lib: 24897 rows
+Initializing KNN pipeline...
+KNN loaded.
+Initializing BERT...
+Initializing recommendation system...
+Loading model and data...
+Loaded 20237 image URLs
+Loaded 20237 MAL URLs
+Loaded 20237 type/sequel info
+Loaded 20237 genre info
+Detected 22 unique genres (max_id: 21)
+Model loaded successfully!
+System initialized successfully.
+BERT loaded.
+INFO:     194.87.0.117:59637 - "OPTIONS /api/get_recs_by_single_title HTTP/1.1" 200 OK
+['Is It Wrong to Try to Pick Up Girls in a Dungeon?', 'Log Horizon', 'Attack on Titan', 'Fairy Tail', 'How a Realist Hero Rebuilt the Kingdom', 'Blue Exorcist', 'The Rising of the Shield Hero', 'Tokyo Ghoul', 'Overlord', 'Guilty Crown', 'I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too', 'High School of the Dead', 'The Legend of the Taiyi Sword Immortal', 'The Irregular at Magic High School', 'Legend of Xianwu', 'Akame ga Kill!', 'InuYasha', 'Assassination Classroom', 'NiNoKuni', 'Naruto']
+INFO:     194.87.0.117:64426 - "POST /api/get_recs_by_single_title HTTP/1.1" 200 OK
+['Is It Wrong to Try to Pick Up Girls in a Dungeon?', 'Log Horizon', 'Attack on Titan', 'Fairy Tail', 'How a Realist Hero Rebuilt the Kingdom', 'Blue Exorcist', 'The Rising of the Shield Hero', 'Tokyo Ghoul', 'Overlord', 'Guilty Crown', 'I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too', 'High School of the Dead', 'The Legend of the Taiyi Sword Immortal', 'The Irregular at Magic High School', 'Legend of Xianwu', 'Akame ga Kill!', 'InuYasha', 'Assassination Classroom', 'NiNoKuni', 'Naruto']
+INFO:     194.87.0.117:65010 - "POST /api/get_recs_by_single_title HTTP/1.1" 200 OK
+['Is It Wrong to Try to Pick Up Girls in a Dungeon?', 'Log Horizon', 'Attack on Titan', 'Fairy Tail', 'How a Realist Hero Rebuilt the Kingdom', 'Blue Exorcist', 'The Rising of the Shield Hero', 'Tokyo Ghoul', 'Overlord', 'Guilty Crown', 'I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too', 'High School of the Dead', 'The Legend of the Taiyi Sword Immortal', 'The Irregular at Magic High School', 'Legend of Xianwu', 'Akame ga Kill!', 'InuYasha', 'Assassination Classroom', 'NiNoKuni', 'Naruto']
+INFO:     194.87.0.117:54662 - "POST /api/get_recs_by_single_title HTTP/1.1" 200 OK
+['Overlord', 'Black Clover', 'That Time I Got Reincarnated as a Slime', 'The Legend of the Taiyi Sword Immortal', 'Sword Art Online: Alicization', 'Cautious Hero: The Hero Is Overpowered but Overly Cautious', 'Solo Leveling', "Arifureta: From Commonplace to World's Strongest", 'Demon Lord, Retry!', 'Gate', "Wise Man's Grandchild", 'Glorious Revenge of Ye Feng', 'Fire Force', 'Sword Art Online: Alicization - War of Underworld', 'Tsukimichi -Moonlit Fantasy-', 'GOBLIN SLAYER', 'The Misfit of Demon King Academy', 'Reincarnated as a Sword', 'Saga of Tanya the Evil', 'Hunter x Hunter']
+INFO:     194.87.0.117:53237 - "POST /api/get_recs_by_single_title HTTP/1.1" 200 OK
+["Didn't I Say to Make My Abilities Average in the Next Life?!", 'Demon Lord, Retry!', 'That Time I Got Reincarnated as a Slime', 'Black Clover', 'CHOYOYU!: High School Prodigies Have It Easy Even in Another World!', 'TSUKIMICHI -Moonlit Fantasy-', 'The Slime Diaries', 'Fairy Tail', 'Radiant', 'Black Clover: Sword of the Wizard King', 'Somali and the Forest Spirit', 'Kemono Michi: Rise Up', "If It's for My Daughter, I'd Even Defeat a Demon Lord", 'Orphen', 'No Guns Life', 'FAIRY TAIL 100 YEARS QUEST', 'Welcome to Demon School! Iruma-kun', 'Skeleton Knight in Another World', 'Princess Connect! Re:Dive', 'The Legend of the Taiyi Sword Immortal']
+INFO:     194.87.0.117:56931 - "POST /api/get_recs_by_single_title HTTP/1.1" 200 OK
+INFO:     217.66.157.117:8572 - "OPTIONS /api/get_recs_by_single_title HTTP/1.1" 200 OK
+['Mob Psycho 100', 'Demon Slayer: Kimetsu no Yaiba', 'My Hero Academia', 'JUJUTSU KAISEN', 'Undead Unluck', 'Death Note', 'DAN DA DAN', 'My Hero Academia Season 3', 'SPY x FAMILY', 'Your Name.', 'Dragon Ball', 'Assassination Classroom', 'Fullmetal Alchemist: Brotherhood', 'Fire Force', 'Hunter x Hunter', 'Naruto', 'Food Wars! Shokugeki no Soma', 'Naruto: Shippuden', 'One Piece', 'Noragami']
+INFO:     217.66.157.117:19740 - "POST /api/get_recs_by_single_title HTTP/1.1" 200 OK
+INFO:     194.87.0.117:57513 - "OPTIONS /api/get_recs_by_single_title HTTP/1.1" 200 OK
+['Toradora!', 'Wolf Children', 'Your Name.', 'I Want to Eat Your Pancreas', 'Death Note', 'Josee, the Tiger and the Fish', 'I Want To Eat Your Pancreas', 'Demon Slayer: Kimetsu no Yaiba', 'Your lie in April', 'Haikyu!!', 'Blue Spring Ride', 'Erased', 'Love, Chunibyo & Other Delusions', 'My Neighbor Totoro', 'Anohana: The Flower We Saw That Day', 'Your Lie in April', 'My Teen Romantic Comedy SNAFU', 'The Promised Neverland', 'My Teen Romantic Comedy SNAFU TOO!', 'Violet Evergarden']
+INFO:     194.87.0.117:61897 - "POST /api/get_recs_by_single_title HTTP/1.1" 200 OK
+['Mob Psycho 100', 'Demon Slayer: Kimetsu no Yaiba', 'My Hero Academia', 'JUJUTSU KAISEN', 'Undead Unluck', 'Death Note', 'DAN DA DAN', 'My Hero Academia Season 3', 'SPY x FAMILY', 'Your Name.', 'Dragon Ball', 'Assassination Classroom', 'Fullmetal Alchemist: Brotherhood', 'Fire Force', 'Hunter x Hunter', 'Naruto', 'Food Wars! Shokugeki no Soma', 'Naruto: Shippuden', 'One Piece', 'Noragami']
+INFO:     217.66.157.117:32140 - "POST /api/get_recs_by_single_title HTTP/1.1" 200 OK
+['Mob Psycho 100', 'Demon Slayer: Kimetsu no Yaiba', 'My Hero Academia', 'JUJUTSU KAISEN', 'Undead Unluck', 'Death Note', 'DAN DA DAN', 'My Hero Academia Season 3', 'SPY x FAMILY', 'Your Name.', 'Dragon Ball', 'Assassination Classroom', 'Fullmetal Alchemist: Brotherhood', 'Fire Force', 'Hunter x Hunter', 'Naruto', 'Food Wars! Shokugeki no Soma', 'Naruto: Shippuden', 'One Piece', 'Noragami']
+INFO:     217.66.157.117:10378 - "POST /api/get_recs_by_single_title HTTP/1.1" 200 OK

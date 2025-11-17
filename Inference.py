@@ -376,7 +376,7 @@ def get_filters():
     filters_qna = {
         "show_movies": ["Include Movies?", "yes"],
         "show_tv": ["Include TV Series?", "yes"],
-        "show_ova": ["Include OVA/ONA/Special?", "yes"],
+        "show_ova": ["Include OVA/ONA/Special?", "no"],
         "show_sequels": ["Include Sequels?", "no"],
         "show_hentai": ["Include Hentai?", "no"]
     }
