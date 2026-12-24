@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use AKANE in your research, please cite the paper below."
+type: software
+title: "AKANE recommendation server"
+authors:
+  - family-names: Putintsev
+    given-names: Pavel
+repository-code: "https://github.com/Pasha883/Anime-Rec-Server"
+url: "https://pasha883.online/akane"
+license: Apache-2.0
+preferred-citation:
+  type: generic
+  title: "AKANE: Franchise-Aware Ranking and Discovery in Cross-Domain Sequential Recommendation"
+  authors:
+    - family-names: Putintsev
+      given-names: Pavel
+  publisher:
+    name: alphaXiv
+  year: 2026
+  doi: "10.83249/kbsh-wv12"
+  url: "https://www.alphaxiv.org/abs/2612.akane-franchise-aware-sequential-recommendation"

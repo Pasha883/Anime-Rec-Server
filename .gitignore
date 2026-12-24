@@ -4,3 +4,26 @@
 /__pycache__
 /anilist_anime_data_complete.csv
 /anime_titles.csv
+
+# Local files
+.env
+.env.*
+*.log
+/data/
+/runs/
+/models/*.pt
+/models/akane*/
+**/ep_table_s*.npy
+**/manifest.json
+*.pt
+*.pth
+*.pkl
+*.npy
+*.npz
+*.csv
+*.jsonl
+*.parquet
+*.safetensors
+*.py[cod]
+__pycache__/
+.venv/
